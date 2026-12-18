@@ -38,14 +38,17 @@
 <a href="#delete"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18 M9 6V3h6v3 M6 6l1 15h10l1-15 M10 10v7 M14 10v7"/></svg>Smazání účtu</a>
 <a href="#rights"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v19 M6 21h12 M4 6h16 M6 6l-4 9h8z M18 6l-4 9h8z"/></svg>Tvoje práva</a>
 </nav>
-<small>Aktualizováno <time datetime="2026-12-15">15. prosince 2026</time></small></aside>
+<small>Aktualizováno <time datetime="2026-12-18">18. prosince 2026</time></small></aside>
 <article>
-<div class="tip"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6z M8 12l3 3 5-6"/></svg><div><h2>Hraj pod přezdívkou</h2><p>Vymysli si jméno, podle kterého tě ostatní nepoznají. Nepiš do něj své skutečné jméno, školu ani telefon. S nastavením účtu ti může pomoct rodič.</p></div></div>
+<div class="tip"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6z M8 12l3 3 5-6"/></svg><div><h2>Hraj pod přezdívkou</h2><p>Hra ti nabídne přezdívku z anglických slov a číslic. Kostkou si můžeš vylosovat jinou. Změnit můžeš i avatara. S nastavením účtu ti může pomoct rodič.</p></div></div>
 <section tabindex="-1" id="profile"><h2>Co o tobě vidí ostatní?</h2>
 <p>V režimu <strong>Výzva</strong> se může ve veřejném žebříčku objevit tvoje přezdívka, avatar, skóre a pořadí. Žebříček nezobrazuje tvůj e-mail ani chyby z tréninku.</p>
-<p>Přezdívku a avatara si vybíráš ve hře. I když hraješ bez hesla, při připojení k internetu se může vytvořit profil s jedinečným identifikátorem na serveru.</p></section>
+<p>V režimu <strong>Online Duel</strong> soupeř vidí tvého avatara, jméno vybrané postavy a tvůj postup v závodě. Tvoji profilovou přezdívku ani e-mail nevidí. Ve hře není chat. Šestimístný kód sdílej jen s kamarádem, se kterým chceš hrát.</p>
+<p>V <strong>Rodinné výzvě</strong> hrajete na jednom zařízení. Zadaná jména a výsledky tohoto zápasu zůstávají jen na něm a po zavření výzvy se zahodí.</p></section>
 <section tabindex="-1" id="data"><h2>Co si hra pamatuje?</h2>
 <p><strong>Na zařízení</strong> zůstávají profil, přihlášení, jazyk, nastavení zvuku, zvolený režim, výsledky, sbírka karet a pokrok.</p>
+<p><strong>Při prvním spuštění</strong> vznikne profil hosta na zařízení. Hra požádá server o volnou přezdívku. Tím ještě účet nevzniká. Profil s jedinečným identifikátorem na serveru vznikne při registraci nebo při prvním odeslání skóre ve Výzvě, a to i z nedokončeného kola a bez hesla. Potom se k profilu mohou přenést i karty a dřívější pokusy z Tréninku.</p>
+<p><strong>Online Duel.</strong> Aby hra mohla spojit soupeře, vybrat svět a určit vítěze, posílá službě Supabase náhodný identifikátor pro daný souboj, číslo avatara, volbu světa, odpovědi a postup v závodě. Soukromá místnost používá i kód pro připojení. Server zaznamenává čas posledního spojení každého hráče. Výsledky Duelu se do veřejného žebříčku nezapisují.</p>
 <p><strong>Na serveru</strong> se k profilu ukládají karty, herní kola a rekordy. Ve Výzvě hra posílá odpovědi a časy pro výpočet skóre. V Tréninku si pro každý příklad pamatuje až osm posledních pokusů, včetně času, rychlosti odpovědi a úspěchu na první pokus. Díky tomu častěji nabídne obtížnější příklady. Výběr příkladů nemá vliv na školní známky.</p>
 <p><strong>Pro hraní na více zařízeních</strong> si nastavíš heslo nebo použiješ propojený účet. Při registraci přezdívkou nepotřebuješ e-mail. Heslo ověřuje Supabase Auth. Při volitelném přihlášení přes Google ve webové hře může tato služba získat identifikátor účtu Google, e-mail a základní profil.</p></section>
 <section tabindex="-1" id="processing"><h2>Kdo údaje zpracovává a proč?</h2>
@@ -55,6 +58,7 @@
 <p>Při spojení mohou servery zaznamenat IP adresu, čas přístupu a technické chyby. Tyto záznamy slouží našemu oprávněnému zájmu na ochraně služby před zneužitím a řešení závad. Žádosti o uplatnění práv vyřizujeme pro splnění zákonných povinností.</p>
 <p>Poskytovatelé mohou údaje zpracovávat i mimo Evropský hospodářský prostor. Podle země a služby se mohou použít rozhodnutí o odpovídající ochraně nebo standardní smluvní doložky Evropské komise. Informace o konkrétních zárukách a jejich kopii si můžeš vyžádat na kontaktním e-mailu.</p></section>
 <section tabindex="-1" id="storage"><h2>Jak dlouho údaje zůstávají?</h2>
+<p><strong>Místnost Duelu</strong> platí při čekání 10 minut. Se začátkem odpočtu každého kola se platnost nastaví na dalších 15 minut. Když server přijme žádost o odchod, místnost smaže. Zbylé prošlé záznamy odstraní při dalším hledání soupeře, vytváření místnosti nebo pokusu o připojení.</p>
 <p>Profil, výsledky a postup uchováváme po dobu existence účtu. Odhlášení ani odinstalování hry tento účet ze serveru nesmaže. Starší pokusy v tréninku postupně nahrazují nové.</p>
 <p>Technické záznamy uchováváme po dobu potřebnou k řešení závad a ochraně služby. Po vyřízení žádosti ponecháme jen nezbytné záznamy po dobu, kterou vyžaduje zákon nebo ochrana právních nároků. Dočasné záložní kopie mohou přetrvat do jejich obměny.</p></section>
 <section tabindex="-1" id="delete"><h2>Jak smazat účet Mythiply</h2>
